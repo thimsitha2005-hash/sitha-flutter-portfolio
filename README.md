@@ -1,16 +1,108 @@
-# sitha_flutter_portfolio
 
-A new Flutter project.
+# Thim Sitha | Flutter Developer Portfolio
 
-## Getting Started
+Welcome to my personal portfolio repository.
 
-This project is a starting point for a Flutter application.
+I am a Management Information Systems (MIS) graduate
+interested in Flutter and mobile application development.
+I enjoy building user-friendly applications and learning
+new technologies through practical projects.
 
-A few resources to get you started if this is your first Flutter project:
+## Live Portfolio
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🌐 https://sitha-portfolio.web.app
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## About This Project
+
+This portfolio is developed using Flutter and Dart
+to showcase my technical skills, personal projects,
+and development experience.
+
+## Portfolio Sections
+
+- Home – Introduction and professional summary
+- About Me – Education and career interests
+- Technical Skills – Programming and development tools
+- Projects – Coffee Shop and E-Commerce applications
+- Video Demonstrations – YouTube project demos
+- Contact – Email and professional links
+
+## Featured Projects
+
+### 1. Coffee Shop App
+
+A coffee shop mobile application focused on
+UI development and user interface design.
+
+- Flutter and Dart
+- Product and category screens
+- Shopping cart interface
+- User interface components
+
+GitHub:
+https://github.com/thimsitha2005-hash/coffee-shop-app
+
+YouTube Demo:
+https://youtu.be/z0cWtQK9nRQ
+
+### 2. E-Commerce Shop App
+
+A mobile shopping application that integrates
+REST APIs and JSON data.
+
+- Flutter and Dart
+- REST API integration
+- JSON parsing
+- Product listing and details
+- Screen navigation
+
+GitHub:
+https://github.com/thimsitha2005-hash/e-commerce-shop-app
+
+YouTube Demo:
+https://youtu.be/K8S6xJVQtMc
+
+## Technologies
+
+- Flutter
+- Dart
+- REST API
+- JSON
+- Git and GitHub
+- Firebase Hosting
+
+## Run This Project Locally
+
+1. Clone the repository
+
+   git clone https://github.com/thimsitha2005-hash/sitha-flutter-portfolio.git
+
+2. Open the project directory
+
+   cd sitha-flutter-portfolio
+
+3. Install dependencies
+
+   flutter pub get
+
+4. Run the application
+
+   flutter run -d chrome
+
+5. Build for production
+
+   flutter build web --release
+
+## Contact
+
+Email: thimsitha2005@gmail.com
+
+GitHub:
+https://github.com/thimsitha2005-hash
+
+Portfolio:
+https://sitha-portfolio.web.app
+
+---
+
+Developed by Thim Sitha
