@@ -289,7 +289,7 @@ class HomePage extends StatelessWidget {
                     tech: ['Flutter', 'Dart', 'REST API', 'JSON', 'Navigation'],
                     githubUrl:
                     'https://github.com/thimsitha2005-hash/e-commerce-shop-app',
-                    youtubeUrl: 'https://youtu.be/K8S6xJVQtMc',
+                    youtubeUrl: 'https://youtu.be/XqGwWy0rwOs',
                   ),
 
                   const SizedBox(height: 80),
