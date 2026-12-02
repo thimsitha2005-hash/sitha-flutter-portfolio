@@ -60,7 +60,7 @@ GitHub:
 https://github.com/thimsitha2005-hash/e-commerce-shop-app
 
 YouTube Demo:
-https://youtu.be/K8S6xJVQtMc
+https://youtu.be/XqGwWy0rwOs
 
 ## Technologies
 
